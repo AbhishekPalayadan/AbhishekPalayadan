@@ -1,3 +1,1 @@
-## Hi, I'm Abhishek
-
-Full-Stack Developer specializing in the MERN stack. I enjoy building reliable web applications, exploring modern technologies, and solving real-world problems through code.
+I am a Full Stack Web Developer with experience in building responsive and user-friendly web applications using the MERN stack. I specialize in JavaScript, Node.js, Express.js, MongoDB, EJS, HTML, and CSS, with a strong focus on writing clean, maintainable, and efficient code. I have hands-on experience developing RESTful APIs, implementing authentication and authorization, integrating payment gateways, managing databases, and deploying applications on AWS using Nginx and PM2. I enjoy solving real-world problems through software development and continuously improving my technical and problem-solving skills. My goal is to build scalable, reliable, and impactful web applications while growing as a software engineer.
